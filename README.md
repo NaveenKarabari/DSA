@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NaveenKarabari/DSA/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/NaveenKarabari/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/NaveenKarabari/DSA/tree/master/0561-array-partition) |
 ## Linked List
 |  |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/NaveenKarabari/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/NaveenKarabari/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/NaveenKarabari/DSA/tree/master/0217-contains-duplicate) |
+| [0387-first-unique-character-in-a-string](https://github.com/NaveenKarabari/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -63,4 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NaveenKarabari/DSA/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/NaveenKarabari/DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/NaveenKarabari/DSA/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
