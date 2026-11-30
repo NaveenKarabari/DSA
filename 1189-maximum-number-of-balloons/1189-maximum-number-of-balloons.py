@@ -1,18 +1,16 @@
 class Solution:
     def maxNumberOfBalloons(self, text: str) -> int:
-
-        h = {}
+        d = defaultdict(int)
 
         for i in text:
-            if i in h:
-                h[i] += 1
-            else:
-                h[i] = 1
+            d[i] += 1
+        
+        m = float(inf)
 
-        return min(
-            h.get('b', 0),
-            h.get('a', 0),
-            h.get('l', 0) // 2,
-            h.get('o', 0) // 2,
-            h.get('n', 0)
-        )
+        for c in "balon":
+            if c == "l" or c == "o":
+                m = min(d[c]//2, m)
+            else:
+                m = min(d[c], m)
+        
+        return m
