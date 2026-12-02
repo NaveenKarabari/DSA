@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/NaveenKarabari/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/NaveenKarabari/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/NaveenKarabari/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/NaveenKarabari/DSA/tree/master/0242-valid-anagram) |
 | [0561-array-partition](https://github.com/NaveenKarabari/DSA/tree/master/0561-array-partition) |
 ## Greedy
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/NaveenKarabari/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/NaveenKarabari/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/NaveenKarabari/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/NaveenKarabari/DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/NaveenKarabari/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/NaveenKarabari/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/NaveenKarabari/DSA/tree/master/0409-longest-palindrome) |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/NaveenKarabari/DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/NaveenKarabari/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/NaveenKarabari/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/NaveenKarabari/DSA/tree/master/0409-longest-palindrome) |
